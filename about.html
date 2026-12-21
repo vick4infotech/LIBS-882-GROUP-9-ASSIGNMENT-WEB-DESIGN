@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en-NG">
+  <head>
+    <!-- From Getting Started with HTML, I used a distinct title because readers need to identify each tab. -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Us | INEC · Citizens’ guide</title>
+    <!-- From Using Hypertext Links, I used local icon paths because the tab should identify the guide even offline. -->
+    <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48 64x64" href="favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+    <meta name="theme-color" content="#073d30" />
+    <!-- From HTML and the Web, I separated presentation from content because all four documents share one design. -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <!-- From Using Hypertext Links, I used relative addresses because the navigation must work after extraction. -->
+      <div class="wrap bar">
+        <a href="index.html"
+          ><img
+            class="logo"
+            src="images/inec-logo.png"
+            alt="Independent National Electoral Commission home"
+        /></a>
+        <nav aria-label="Main">
+          <a href="index.html"><img class="icon" src="images/icon-house.svg" alt="" />Home</a
+          ><a aria-current="page" href="about.html"
+            ><img class="icon" src="images/icon-info.svg" alt="" />About Us</a
+          ><a href="organisation.html"
+            ><img class="icon" src="images/icon-network.svg" alt="" />Organisation</a
+          ><a href="contact.html"><img class="icon" src="images/icon-mail.svg" alt="" />Contact Us</a>
+        </nav>
+        <a class="official" href="https://www.inecnigeria.org/"
+          >Official INEC site <img class="icon" src="images/icon-arrow-up-right.svg" alt=""
+        /></a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <small>About us</small>
+          <h1>The story of <em>INEC</em></h1>
+          <p>
+            From Nigeria’s first pre-independence elections to a permanent commission with offices across
+            the federation.
+          </p>
+        </div>
+      </section>
+      <!-- From Using Hypertext Links, I linked to section IDs so readers can reach the chart without scrolling. -->
+      <nav class="wrap topics" aria-label="About Us sections">
+        <a href="#history">History</a><a href="#purpose">Mission and vision</a>
+        <a href="#values">Core values</a><a href="#mandate">Mandate</a>
+        <a href="#structure">Organisational structure</a>
+      </nav>
+      <section id="history" class="wrap duo space">
+        <div>
+          <small>History</small>
+          <h2>How it began</h2>
+          <p>
+            The Electoral Commission of Nigeria (ECN) organised the 1959 federal elections before independence.
+            The Federal Electoral Commission (FEC) oversaw the federal and regional elections of 1964 and 1965.
+          </p>
+          <!-- From Creating Lists in HTML, I used an ordered list because the sequence explains how INEC emerged. -->
+          <ol class="years">
+            <li><b>1979 and 1983</b> The Federal Electoral Commission (FEDECO) conducted both general elections. The first ushered in the Second Republic.</li>
+            <li><b>1987–1993</b> The National Electoral Commission (NEC) managed elections during the transition programme, including the presidential election of 12 June 1993.</li>
+            <li><b>1995</b> General Sani Abacha established the National Electoral Commission of Nigeria (NECON).</li>
+            <li><b>5 August 1998</b> After dissolving NECON, General Abdulsalami Abubakar’s administration established INEC under Decree No. 17 of 1998.</li>
+            <li><b>29 May 1999</b> Following elections organised by INEC, civilian government resumed and the Fourth Republic began.</li>
+          </ol>
+        </div>
+        <div>
+          <figure>
+            <img src="images/history.jpg" alt="A voter casting a ballot during Nigeria’s 1999 elections">
+            <figcaption>Nigeria, 1999 · USAID archive</figcaption>
+          </figure>
+          <h3>Leadership through the years</h3>
+          <p>Former chairmen include Justice Ephraim Akpata, Abel Guobadia, Maurice Iwu, Attahiru Jega and Mahmood Yakubu.</p>
+          <p><a href="https://www.inecnigeria.org/about/leadership">Professor Joash Ojo Amupitan, SAN</a>, took office as Chairman on 23 October 2025.</p>
+        </div>
+      </section>
+      <section class="tint" id="purpose">
+        <div class="wrap duo space">
+          <div>
+            <img class="icon" src="images/icon-target.svg" alt="" />
+            <h2>Our mission</h2>
+            <p>
+              To serve as an independent and effective Election Management Body (EMB) committed to the
+              conduct of free, fair and credible elections for sustainable democracy in Nigeria.
+            </p>
+          </div>
+          <div>
+            <img class="icon" src="images/icon-eye.svg" alt="" />
+            <h2>Our vision</h2>
+            <p>
+              The vision of INEC is to be one of the best Election Management Bodies (EMBs) in the world
+              that meets the aspirations of the Nigerian people.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap space" id="values">
+        <small><img class="icon" src="images/icon-shield-check.svg" alt="">Guiding principles</small>
+        <h2>Core <em>values</em></h2>
+        <!-- From Creating Lists in HTML, I used a definition list because each value needs an explanation. -->
+        <dl class="principles">
+          <div><dt>Autonomy</dt><dd>Make decisions independently of outside pressure.</dd></div>
+          <div><dt>Transparency</dt><dd>Explain decisions and share information openly.</dd></div>
+          <div><dt>Integrity</dt><dd>Act honestly in every electoral process.</dd></div>
+          <div><dt>Credibility</dt><dd>Protect public confidence in elections.</dd></div>
+          <div><dt>Impartiality</dt><dd>Give parties and candidates equal treatment.</dd></div>
+          <div><dt>Dedication</dt><dd>Deliver dependable services to voters.</dd></div>
+          <div><dt>Equity</dt><dd>Treat everyone fairly when applying electoral rules.</dd></div>
+          <div><dt>Excellence</dt><dd>Maintain high professional standards.</dd></div>
+          <div><dt>Teamwork</dt><dd>Coordinate staff and offices across the country.</dd></div>
+          <div><dt>Security</dt><dd>Protect voters, officials and other participants before, during and after elections.</dd></div>
+        </dl>
+      </section>
+      <section class="tint" id="mandate">
+        <div class="wrap space">
+          <small><img class="icon" src="images/icon-vote.svg" alt="">Constitutional mandate</small>
+          <h2>What INEC does</h2>
+          <p>Section 153(1)(f) of Nigeria’s 1999 Constitution, as amended, establishes INEC. Part I of the Third Schedule sets out its composition and powers in paragraphs 14 and 15. Section 2 of the Electoral Act 2026 adds responsibilities for civic education and referendums.</p>
+          <div class="duo">
+            <div>
+              <h3>Elections and voter services</h3>
+              <ul>
+                <li>Organise and supervise elections for President and Vice-President, governors and deputy governors, the National Assembly and State Houses of Assembly.</li>
+                <li>Conduct Area Council elections in the Federal Capital Territory (FCT).</li>
+                <li>Register eligible citizens and maintain and revise the register of voters.</li>
+                <li>Educate voters about elections and democratic participation.</li>
+                <li>Conduct referendums required by the Constitution or an Act of the National Assembly.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Political parties and accountability</h3>
+              <ul>
+                <li>Register parties that meet legal requirements.</li>
+                <li>Monitor party finances, conventions, congresses and primaries.</li>
+                <li>Arrange annual audits of party accounts and publish the findings.</li>
+                <li>Monitor campaigns and issue rules governing political parties.</li>
+                <li>Perform additional duties assigned by the National Assembly.</li>
+              </ul>
+              <p><strong>Who runs council elections?</strong> INEC conducts Area Council elections in the FCT. In the states, State Independent Electoral Commissions conduct local government council elections.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap structure" id="structure">
+        <small><img class="icon" src="images/icon-network.svg" alt="">How INEC is organised</small>
+        <h2>Organisational <em>structure</em></h2>
+        <p>The Chairman, who serves as Chief Electoral Commissioner, and the 12 National Commissioners form the Commission’s policy-making body. Two National Commissioners represent each of Nigeria’s six geopolitical zones.</p>
+        <!-- From HTML and the Web, I used an image with a text description because the reporting lines must also be understandable without the graphic. -->
+        <figure>
+          <a href="images/organogram.png"><img src="images/organogram.svg" alt="INEC organogram showing the Electoral Institute, headquarters and field offices. Select to enlarge." aria-describedby="structure-notes"></a>
+          <figcaption>Group 9’s simplified organogram, adapted from Figures 1.1–1.3 of INEC’s 2015–2025 report.
+            <a href="images/organogram.png">Enlarge the chart</a> · <a href="images/organogram.svg" download>Download SVG</a> ·
+            <a href="https://wp1.inecnigeria.org/wp-content/uploads/Activity-Report-Election-Management-Body.pdf#page=31">View the original report</a></figcaption>
+        </figure>
+        <div class="duo" id="structure-notes">
+          <div>
+            <h3>Headquarters and training</h3>
+            <p>In Abuja, the Secretary heads the Secretariat and coordinates administration. National Commissioners oversee standing committees. Directors lead specialist teams such as ICT, Voter Registry and Electoral Operations.</p>
+            <p>The Electoral Institute has a governing board and a Director General. It trains election personnel and conducts research.</p>
+            <a href="organisation.html#units">Explore departments and responsibilities →</a>
+          </div>
+          <div>
+            <h3>State and local operations</h3>
+            <p>Each state and the FCT has a Resident Electoral Commissioner (REC), assisted by an Administrative Secretary and specialist units. Electoral Officers lead local offices with support from Assistant Electoral Officers.</p>
+            <p>On election day, Presiding Officers manage polling units. Collation Officers combine results at designated centres. Returning Officers declare results for the relevant contests.</p>
+          </div>
+        </div>
+        <h3>Appointments and tenure</h3>
+        <p>The President consults the Council of State before appointing the Chairman and National Commissioners, subject to Senate confirmation. They serve five-year terms and may serve a second term. RECs answer to the Commission and may serve up to two five-year terms under section 6 of the Electoral Act 2026.</p>
+      </section>
+      <section class="wrap split space">
+        <img class="" src="images/nigeria.svg" alt="Administrative map of Nigeria" />
+        <div>
+          <small>National coverage</small>
+          <h2>Across the federation</h2>
+          <p>
+            INEC maintains offices in all 36 states, the Federal Capital Territory and 774 local
+            government areas. Electoral Officers coordinate local operations with Assistant Electoral
+            Officers.
+          </p>
+          <a href="contact.html">Find an office →</a>
+        </div>
+      </section>
+    </main>
+    <aside class="wrap refs">
+      <h2>Sources &amp; credits</h2>
+      <a href="https://www.inecnigeria.org/about">History, mission, vision and values</a> ·
+      <a
+        href="https://wp1.inecnigeria.org/wp-content/uploads/Activity-Report-Election-Management-Body.pdf#page=31"
+        >Election Management in Nigeria 2015–2025</a
+      >
+      · <a href="https://ir.nilds.gov.ng/bitstream/handle/123456789/1729/1999%20consitution.pdf?isAllowed=y&amp;sequence=1">Constitution, sections 153–155 and Third Schedule</a>
+      · <a href="https://www.inecnigeria.org/elections/guidelines">Electoral Act 2026 and election guidelines</a>
+      · <a href="https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=57338">Decree No. 17 of 1998</a>
+      · <a href="https://www.inecnigeria.org/about/directors">Directors</a>
+      · <a href="SOURCES.txt">Image credits</a>
+    </aside>
+    <footer>
+      <div class="wrap foot">
+        <img class="" src="images/flag.svg" alt="Nigerian flag" />
+        <span
+          >LIBS 882 · Group 9 · Independent academic project<br />For official services, visit
+          <a href="https://www.inecnigeria.org/">inecnigeria.org</a>.</span
+        >
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

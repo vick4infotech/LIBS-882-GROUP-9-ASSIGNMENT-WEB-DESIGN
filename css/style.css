@@ -1,0 +1,689 @@
+/* From CSS Attribute, I set the font here because the same typeface must load offline on every screen. */
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../fonts/InstrumentSerif-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../fonts/InstrumentSerif-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-display: swap;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #fcfbf5;
+  color: #103d32;
+  font:
+    16px/1.65 Arial,
+    sans-serif;
+}
+.wrap {
+  width: min(89%, 1260px);
+  margin: auto;
+}
+img,
+object {
+  display: block;
+  max-width: 100%;
+}
+figure,
+blockquote {
+  margin: 0;
+}
+a {
+  color: #09634d;
+  text-underline-offset: 5px;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+:focus-visible {
+  outline: 3px solid #ce8211;
+  outline-offset: 4px;
+}
+.skip {
+  position: absolute;
+  top: -100px;
+  background: white;
+  padding: 10px;
+}
+.skip:focus {
+  top: 0;
+}
+header,
+footer,
+.services {
+  background: #073d30;
+  color: white;
+}
+header a,
+footer a,
+.services a {
+  color: inherit;
+  text-decoration: none;
+}
+.bar,
+.foot,
+nav,
+.quick a,
+small,
+dt,
+.numbers {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.bar,
+.foot {
+  justify-content: space-between;
+  padding: 21px 0;
+}
+.logo {
+  width: 200px;
+}
+nav {
+  gap: clamp(18px, 3vw, 52px);
+  font-size: 15px;
+}
+nav a {
+  border-bottom: 2px solid transparent;
+  padding: 7px 0;
+}
+nav a:hover,
+[aria-current] {
+  border-color: #eacc82;
+}
+.official,
+.btn {
+  display: inline-block;
+  padding: 12px 21px;
+  border-radius: 36px;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.official {
+  border: 1px solid #88a89b;
+}
+.official:hover,
+.btn:hover {
+  background: #efce85;
+  color: #073d30;
+}
+.btn {
+  background: #076248;
+  color: white;
+  margin: 12px 16px 12px 0;
+}
+.line {
+  font-size: 15px;
+  font-weight: bold;
+}
+/* From Formatting Text and Line Height, I kept large headings tight because the commission name spans two lines. */
+h1,
+h2,
+h3,
+blockquote {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.04;
+  margin: 0 0 0.35em;
+}
+h1 {
+  font-size: clamp(52px, 7vw, 108px);
+  letter-spacing: -0.035em;
+}
+em {
+  color: #117659;
+}
+h2 {
+  font-size: clamp(39px, 4.4vw, 70px);
+  letter-spacing: -0.025em;
+}
+h3 {
+  font-size: 29px;
+}
+small {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: #14684f;
+  margin-bottom: 20px;
+}
+small img,
+.foot img {
+  width: 30px;
+}
+p {
+  color: #485d56;
+  max-width: 64ch;
+}
+.hero,
+.duo,
+.split,
+.quick,
+.cards {
+  display: grid;
+  align-items: center;
+}
+.hero {
+  grid-template-columns: 53% 47%;
+  padding: 52px 0 58px;
+}
+.hero h1 {
+  font-size: min(6.55vw, 94px);
+}
+.hero p,
+.intro p {
+  font-size: 18px;
+  max-width: 45ch;
+  margin: 22px 6% 21px 0;
+}
+.cover {
+  width: 100%;
+  height: clamp(420px, 39vw, 565px);
+  object-fit: cover;
+  object-position: 64% center;
+  border-radius: 48% 48% 8px 8px;
+}
+.quick {
+  grid-template-columns: repeat(4, 1fr);
+  padding: 28px 0;
+}
+.quick a {
+  padding: 10px 7%;
+  border-right: 1px solid #497064;
+}
+.quick a:first-child {
+  padding-left: 0;
+}
+.quick a:last-child {
+  border: 0;
+}
+.quick span {
+  margin-left: auto;
+  color: #f2cf7d;
+}
+.quick a:hover,
+.foot a:hover {
+  color: #f2cf7d;
+}
+.icon {
+  width: 26px;
+  height: 26px;
+  filter: brightness(0) saturate(100%) invert(31%) sepia(33%) saturate(901%) hue-rotate(111deg);
+}
+.quick .icon {
+  filter: invert(1);
+}
+/* From Margin and Padding, I separated sections with internal space because the background colours should extend to their edges. */
+.space {
+  padding: 78px 0;
+}
+.split {
+  grid-template-columns: 34% 1fr;
+  gap: 9%;
+}
+.duo {
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: start;
+}
+.split img,
+.duo figure img,
+figure img {
+  width: 100%;
+  border-radius: 12px;
+}
+.split .portrait {
+  max-width: 325px;
+  margin: auto;
+}
+blockquote {
+  font-size: clamp(26px, 2.6vw, 42px);
+  line-height: 1.21;
+  margin: 24px 0;
+}
+.tint,
+.intro,
+.office {
+  background: #eaf0e5;
+}
+.intro {
+  padding: 65px 0;
+  background: linear-gradient(105deg, #eaf0e5 60%, #d7e4d4);
+}
+.intro p {
+  max-width: 65ch;
+  margin-bottom: 0;
+}
+figcaption,
+caption,
+.refs,
+.foot,
+.cards article {
+  font-size: 14px;
+}
+figcaption,
+caption {
+  padding: 14px 0;
+  color: #476357;
+  text-align: left;
+}
+.numbers {
+  gap: 8px;
+  margin: 18px 0;
+}
+.numbers a {
+  border: 1px solid #809e90;
+  border-radius: 50%;
+  width: 42px;
+  text-align: center;
+  text-decoration: none;
+}
+.numbers a:hover,
+.numbers a:focus {
+  background: #073d30;
+  color: white;
+}
+.strip {
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 5px;
+  scrollbar-color: #43705e #ceddcf;
+}
+.strip figure {
+  flex: 0 0 45%;
+  scroll-snap-align: start;
+  scroll-margin-top: 80px;
+}
+.strip img {
+  height: clamp(200px, 24vw, 370px);
+  object-fit: cover;
+  background: white;
+}
+.strip #slide3 img {
+  object-fit: contain;
+}
+.strip figure:target {
+  outline: 2px solid #147456;
+  outline-offset: 2px;
+}
+.phone {
+  float: right;
+  width: 28%;
+}
+.pvc img,
+.support {
+  width: 80px;
+  float: right;
+}
+.years {
+  padding-left: 20px;
+}
+li {
+  padding: 6px;
+}
+.years b {
+  margin-right: 9px;
+}
+.duo .icon {
+  margin-bottom: 16px;
+}
+.cards {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 36px 24px;
+  align-items: start;
+  margin-top: 40px;
+}
+.cards a {
+  text-decoration: none;
+}
+.cards a:hover {
+  text-decoration: underline;
+}
+.cards img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4/5;
+  object-fit: contain;
+  background: #e9eee6;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+.cards article:nth-child(2) img,
+.cards article:last-child img {
+  object-fit: cover;
+  object-position: 78% center;
+}
+/* From Using Tables, I shaded alternate rows because a reader must follow each name across to its duties. */
+.scroll {
+  overflow: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+td,
+th {
+  text-align: left;
+  padding: 16px;
+  vertical-align: top;
+}
+thead {
+  background: #073d30;
+  color: white;
+}
+tbody tr:nth-child(odd) {
+  background: #edf1e8;
+}
+dt {
+  font-weight: bold;
+}
+dd {
+  margin: 4px 0 22px 40px;
+}
+.office {
+  padding: 32px;
+  border-radius: 12px;
+}
+.office img:first-child:not(.icon) {
+  width: 100%;
+  margin-bottom: 28px;
+  border-radius: 6px;
+}
+address {
+  font-style: normal;
+  margin: 12px 0;
+}
+.refs {
+  padding: 32px 0;
+  border-top: 1px solid #bbccc2;
+  line-height: 2;
+}
+.refs h2 {
+  font:
+    bold 15px Arial,
+    sans-serif;
+}
+.foot span {
+  margin-right: auto;
+}
+.foot {
+  padding: 30px 0;
+}
+/* From HTML and the Web, I used CSS for layout because smaller screens need the same content in a simpler reading order. */
+@media (max-width: 960px) {
+  .bar {
+    flex-wrap: wrap;
+  }
+  .bar nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+  .quick,
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  .quick a {
+    padding: 12px 6%;
+  }
+  .quick a:nth-child(odd) {
+    padding-left: 0;
+  }
+  .quick a:nth-child(even) {
+    border: none;
+  }
+  .hero h1 {
+    font-size: 6.7vw;
+  }
+  .hero p {
+    font-size: 16px;
+  }
+  .strip figure {
+    flex-basis: 75%;
+  }
+}
+@media (max-width: 720px) {
+  .wrap {
+    width: 90%;
+  }
+  .logo {
+    width: 145px;
+  }
+  .official {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+  .bar {
+    padding: 14px 0 8px;
+    gap: 10px;
+  }
+  .bar nav {
+    justify-content: space-between;
+    font-size: 13px;
+    gap: 4px;
+  }
+  .hero,
+  .split,
+  .duo,
+  .quick {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .hero,
+  .space,
+  .intro {
+    padding: 40px 0;
+  }
+  .hero h1 {
+    font-size: 12.6vw;
+  }
+  .cover {
+    height: 85vw;
+  }
+  .btn {
+    font-size: 13px;
+    padding: 12px 16px;
+    margin-right: 8px;
+  }
+  .line {
+    font-size: 13px;
+  }
+  .quick {
+    gap: 0;
+    padding: 14px 0;
+  }
+  .quick a {
+    border: none;
+    border-bottom: 1px solid #497064;
+    padding: 15px 0;
+  }
+  .strip figure {
+    flex-basis: 95%;
+  }
+  .cards {
+    gap: 22px 12px;
+  }
+  h3 {
+    font-size: 23px;
+  }
+  .office {
+    padding: 18px;
+  }
+  td,
+  th {
+    padding: 10px;
+    font-size: 13px;
+  }
+  .foot {
+    font-size: 12px;
+  }
+  .foot img {
+    display: none;
+  }
+  .split .portrait {
+    width: 70%;
+  }
+}
+.bar .icon,
+h2 .icon {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 6px;
+  width: 16px;
+  height: 16px;
+}
+.bar .icon {
+  filter: invert(1);
+}
+.official .icon {
+  margin: 0 0 0 4px;
+}
+@media (max-width: 1150px) {
+  .bar .icon {
+    display: none;
+  }
+}
+a .arrow {
+  display: inline-block;
+  vertical-align: middle;
+  width: 16px;
+  height: 16px;
+}
+.quick .arrow {
+  filter: invert(1);
+}
+.cover {
+  object-position: 86% center;
+}
+@media (min-width: 961px) {
+  .hero h1 {
+    font-size: min(6.1vw, 86px);
+  }
+}
+@media (max-width: 720px) {
+  .support {
+    float: none;
+    width: 38px;
+  }
+}
+
+/* From CSS Attribute, I used contrast and spacing because the navigation and main action should stand out. */
+header { border-bottom: 3px solid #dfbb73; }
+.bar { padding-block: 16px; }
+.logo { filter: brightness(1.32); }
+.bar nav a { font-weight: 600; }
+.bar [aria-current] { color: #ffdd98; }
+.skip { z-index: 3; }
+.hero-photo {
+  position: relative;
+  isolation: isolate;
+  margin: 12px 0 0 16px;
+}
+.hero-photo::before {
+  content: "";
+  position: absolute;
+  inset: -15px 15px 15px -15px;
+  border: 2px solid #c89c48;
+  border-radius: 50% 50% 14px 14px;
+  z-index: -1;
+}
+.cover {
+  border-radius: 50% 50% 14px 14px;
+  box-shadow: 0 16px 30px #11392d20;
+  object-position: 93% center;
+}
+.hero small, .intro small { letter-spacing: .2em; }
+.btn { box-shadow: 0 5px 12px #143d3024; }
+.services { background: linear-gradient(115deg,#083c30,#006048); }
+.quick a { font-weight: 600; }
+.quick .icon { filter: brightness(0) invert(1); }
+.quick a:hover span { transform: translate(2px,-2px); }
+.split .portrait { box-shadow: 12px 12px #e4bb6e; }
+blockquote { padding-left: 20px; border-left: 3px solid #cf9f49; }
+.numbers a { background: white; font-weight: 600; }
+.strip { padding: 8px 6px 14px; }
+.strip figcaption { font-weight: 600; color: #073d30; }
+.strip figure:target { border-radius: 10px; }
+.intro {
+  background: linear-gradient(90deg,#f1f5e7 0%,#e5f2e8 48%,#e5f2e850 100%),
+              url("../images/banner.png") center/cover;
+}
+.intro h1 { font-size: clamp(46px,6.5vw,94px); }
+.intro p { max-width: 52ch; color: #244b3d; }
+.years { padding: 0 0 0 23px; border-left: 2px solid #cbab67; list-style: none; }
+.years li { position: relative; padding: 10px 0; }
+.years li::before {
+  content: "";
+  position: absolute;
+  left: -30px;
+  top: 17px;
+  width: 12px;
+  height: 12px;
+  background: #117659;
+  border-radius: 50%;
+}
+.years b { color: #08634a; }
+.cards article {
+  height: 100%;
+  padding: 10px 10px 19px;
+  background: white;
+  border: 1px solid #dae4d9;
+  border-radius: 14px;
+  box-shadow: 0 6px 17px #093f3010;
+  color: #456156;
+}
+.cards article:hover, .cards article:focus-within { border-color: #0a7959; }
+.cards h3 { color: #073d30; line-height: 1.13; }
+.cards img.arrow { background: transparent; margin: 0; }
+tbody tr:hover { background: #ffedbc; }
+.office { box-shadow: inset 0 -4px #d5ae62; }
+dt { color: #09634d; }
+.refs a { line-height: 2.3; }
+footer { border-top: 4px solid #ddb869; }
+/* From Formatting Text, I retained a plain background behind smaller text so the banner cannot reduce contrast. */
+@media (max-width: 960px) {
+  .intro { background: linear-gradient(100deg,#f4f4e6,#d8eee0); }
+  .hero-photo { margin-left: 10px; }
+}
+@media (max-width: 720px) {
+  .bar { padding-block: 13px 6px; }
+  .hero-photo { margin: 12px 0 0 14px; }
+  .hero-photo::before { inset: -10px 10px 10px -10px; }
+  .cards h3 { font-size: clamp(21px,5vw,28px); overflow-wrap: anywhere; }
+  .quick a { font-size: 16px; }
+  .quick a:nth-child(2) { border-bottom: 1px solid #497064; }
+  .intro p { font-size: 16px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .btn, .quick span, .cards article, .numbers a { transition: all .18s ease; }
+  .btn:hover { transform: translateY(-2px); }
+  .strip { scroll-behavior: smooth; }
+}
+
+/* From Margin and Padding, I separated the topic links so phone users can select them independently. */
+.topics { flex-wrap:wrap; gap:6px 24px; padding:16px 0; border-bottom:1px solid #c8d9cb; }
+.topics a { font-weight:bold; text-decoration:none; }
+.topics a:hover { border-color:#097659; }
+.principles { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 5%; }
+.principles div { padding:16px 0; border-top:1px solid #c8d9cb; }
+.principles dd { margin:3px 0 0; }
+.structure { padding-top:72px; }
+.structure figure { margin:32px 0 12px; }
+.structure h3, #history h3, #mandate h3 { margin-top:28px; }
+.structure p, #mandate p { max-width:83ch; }
+@media(max-width:720px){
+  .principles { grid-template-columns:1fr; }
+  .topics { justify-content:flex-start; font-size:14px; }
+  .structure { padding-top:40px; }
+}

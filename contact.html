@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en-NG">
+  <head>
+    <!-- From Getting Started with HTML, I used a distinct title because readers need to identify each tab. -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us | INEC · Citizens’ guide</title>
+    <!-- From Using Hypertext Links, I used local icon paths because the tab should identify the guide even offline. -->
+    <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48 64x64" href="favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+    <meta name="theme-color" content="#073d30" />
+    <!-- From HTML and the Web, I separated presentation from content because all four documents share one design. -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <!-- From Using Hypertext Links, I used relative addresses because the navigation must work after extraction. -->
+      <div class="wrap bar">
+        <a href="index.html"
+          ><img
+            class="logo"
+            src="images/inec-logo.png"
+            alt="Independent National Electoral Commission home"
+        /></a>
+        <nav aria-label="Main">
+          <a href="index.html"><img class="icon" src="images/icon-house.svg" alt="" />Home</a
+          ><a href="about.html"><img class="icon" src="images/icon-info.svg" alt="" />About Us</a
+          ><a href="organisation.html"
+            ><img class="icon" src="images/icon-network.svg" alt="" />Organisation</a
+          ><a aria-current="page" href="contact.html"
+            ><img class="icon" src="images/icon-mail.svg" alt="" />Contact Us</a
+          >
+        </nav>
+        <a class="official" href="https://www.inecnigeria.org/"
+          >Official INEC site <img class="icon" src="images/icon-arrow-up-right.svg" alt=""
+        /></a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <small>Contact us</small>
+          <h1>Get in <em>touch</em></h1>
+          <p>
+            For electoral enquiries, complaints or reports, contact the INEC Citizens Contact Centre
+            directly.
+          </p>
+        </div>
+      </section>
+      <section class="wrap duo space">
+        <div>
+          <small>Citizens Contact Centre</small>
+          <h2>Speak to INEC</h2>
+          <!-- From Creating Lists in HTML, I used a definition list because every contact method needs a clear label. -->
+          <dl>
+            <dt><img class="icon" src="images/icon-phone.svg" alt="" /> Telephone</dt>
+            <dd>
+              <a href="tel:4632">4632</a> · 0700-CALL-INEC<br /><a href="tel:+2349084444333"
+                >+234 908 444 4333</a
+              ><br /><a href="tel:+2349050858629">+234 905 085 8629</a>
+            </dd>
+            <dt><img class="icon" src="images/icon-mail.svg" alt="" /> Email</dt>
+            <dd><a href="mailto:iccc@inec.gov.ng">iccc@inec.gov.ng</a></dd>
+            <dt><img class="icon" src="images/icon-clock.svg" alt="" /> Support hours</dt>
+            <dd>Monday to Friday, 9 am – 5 pm<br />24 hours on election days</dd>
+          </dl>
+          <a href="https://www.inecnigeria.org/"
+            >www.inecnigeria.org <img src="images/icon-arrow-up-right.svg" class="arrow" alt=""
+          /></a>
+        </div>
+        <div class="office">
+          <!-- Optional photo: replace the next src with images/headquarters.jpg and update alt. --><img
+            class=""
+            src="images/banner.png"
+            alt="INEC headquarters contact section"
+          />
+          <small><img class="icon" src="images/icon-map-pin.svg" alt="" /> National headquarters</small>
+          <h2>Abuja, FCT</h2>
+          <address>Plot 436, Zambezi Crescent,<br />Maitama District, Abuja, Nigeria</address>
+          <a
+            class="btn"
+            href="https://www.google.com/maps/search/?api=1&amp;query=INEC+Headquarters+Maitama+Abuja"
+            >Get directions <img src="images/icon-arrow-up-right.svg" class="arrow" alt=""
+          /></a>
+        </div>
+      </section>
+      <section class="tint">
+        <div class="wrap duo space">
+          <div>
+            <img class="icon" src="images/icon-search.svg" alt="" />
+            <h2>Find a local office</h2>
+            <p>Use INEC’s directory for a state headquarters or local government office near you.</p>
+            <a href="https://www.inecnigeria.org/about/state-offices"
+              >Search the directory <img src="images/icon-arrow-up-right.svg" class="arrow" alt=""
+            /></a>
+          </div>
+          <div>
+            <!-- Optional photo: replace the next src with images/contact-centre.jpg and update alt. --><img
+              class="support"
+              src="images/icon-info.svg"
+              alt="Citizen support"
+            />
+            <h2>Official updates</h2>
+            <p>
+              Follow INEC for announcements. Keep voter numbers and other personal details out of public
+              comments.
+            </p>
+            <a href="https://x.com/inecnigeria">X</a> ·
+            <a href="https://www.facebook.com/inecnigeria/">Facebook</a> ·
+            <a href="https://www.instagram.com/inecnigeria/">Instagram</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <aside class="wrap refs">
+      <h2>Sources &amp; credits</h2>
+      <a href="https://www.inecnigeria.org/contact">INEC Citizens Contact Centre</a> ·
+      <a href="https://www.inecnigeria.org/about/state-offices">State offices</a> ·
+      <a href="SOURCES.txt">Image credits</a>
+    </aside>
+    <footer>
+      <div class="wrap foot">
+        <img class="" src="images/flag.svg" alt="Nigerian flag" />
+        <span
+          >LIBS 882 · Group 9 · Independent academic project<br />For official services, visit
+          <a href="https://www.inecnigeria.org/">inecnigeria.org</a>.</span
+        >
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

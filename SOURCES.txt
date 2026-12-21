@@ -1,0 +1,60 @@
+LIBS 882 | INEC citizens’ guide
+Academic demonstration. Independent of INEC. Consult the linked official sites for changes.
+Course reference: Ahmadu Bello University Distance Learning Centre, LIBS 882, Web System Design and Management (2018). Modules 1–3 and glossary.
+Official text: https://www.inecnigeria.org/about (mission and vision), /about/leadership (chairman's quotation). The quotation is an excerpt from his public statement, not a newly authored greeting. Sources for other sections are linked next to the content.
+Organogram: group illustration of selected relationships in INEC, Election Management in Nigeria 2015–2025, section 1.4, Figures 1.1–1.3. https://wp1.inecnigeria.org/wp-content/uploads/Activity-Report-Election-Management-Body.pdf#page=31
+Image credits
+Area shot of polling units — Ibukun Emiola, https://commons.wikimedia.org/wiki/File:Area_shot_of_polling_units.jpg
+Voters queue to cast their vote at Pantami, Gombe — Iyusuf615, https://commons.wikimedia.org/wiki/File:Voters_queue_to_cast_their_vote_at_Pantami,_Gombe.jpg
+Both CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ (original files, displayed in fitted frames).
+Nigeria location map — Uwe Dedering, https://commons.wikimedia.org/wiki/File:Nigeria_location_map.svg CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+1999 election — USAID, public domain. Nigerian flag — Wikimedia Commons.
+Secretary — Independent Nigeria. Jamila Malafa with the Chairman — INEC via Punch. BVAS — BusinessDay. Sample boxes — INEC via Punch. Outreach — Voice of Nigeria. Training — INEC News.
+Official photographs, marks and press material remain their owners’ property. Check permissions before public redistribution.
+Instrument Serif — https://github.com/google/fonts/tree/main/ofl/instrumentserif (OFL included).
+Lucide icons — https://lucide.dev (licence included).
+Asset sources
+images/inec-logo.png  https://www.inecnigeria.org/_nuxt/inec_brand_logo.DKGEZeuH.png
+images/crest.png  https://www.inecnigeria.org/_nuxt/inec_logo_crest_clean.Bwnv6GSg.png
+images/flag.svg  https://upload.wikimedia.org/wikipedia/commons/7/79/Flag_of_Nigeria.svg
+images/banner.png  https://www.inecnigeria.org/_nuxt/about_hero_banner.vdQCicDw.png
+images/hero.jpg  https://www.inecnigeria.org/_nuxt/d53d321a2289ec7e821dbb75b9a08ddf5df53ef0.CtzbxQF9.png
+images/officials.png  https://www.inecnigeria.org/_nuxt/c11079272ce2dad40cfc99c0a60a7ae35549bb02.BToD8Qlh.png
+images/app.png  https://www.inecnigeria.org/_nuxt/86705bcefffa07d2b7fb40167a1895d0ba43d865.Dt921oYL.png
+images/area.jpg  https://upload.wikimedia.org/wikipedia/commons/b/b9/Area_shot_of_polling_units.jpg
+images/voters.jpg  https://upload.wikimedia.org/wikipedia/commons/a/ad/Voters_queue_to_cast_their_vote_at_Pantami,_Gombe.jpg
+images/chairman.png  https://www.inecnigeria.org/_nuxt/chairman_portrait.Ca-gLjjh.png
+images/sam.jpg  https://www.inecnigeria.org/images/leadership/mr-sam-olugbadebo-olumekun-mni.jpg
+images/rhoda.png  https://www.inecnigeria.org/images/leadership/engr-prof-mrs-rhoda-habor-gumus-mnse-mnsche.png
+images/sunday.jpg  https://www.inecnigeria.org/images/leadership/prof-sunday-nwambam-aja.jpg
+images/ken.jpg  https://www.inecnigeria.org/images/leadership/dr-ken-nnamdi-ukeagu-ph-d.jpeg
+images/mohammed.jpg  https://www.inecnigeria.org/images/leadership/mr-mohammed-haruna.jpeg
+images/may.jpg  https://www.inecnigeria.org/images/leadership/mrs-may-agbamuche-mbu.jpg
+images/abdulrazaq.jpg  https://www.inecnigeria.org/images/leadership/abdulrazaq-tukur-yusuf.jpg
+images/secretary.jpg  https://independent.ng/inec-secretariat-gets-new-acting-secretary-as-2027-polls-approach/
+images/jamila.jpg  https://punchng.com/inec-welcomes-new-national-commissioner/
+images/history.jpg  https://commons.wikimedia.org/wiki/File%3AElection_in_Nigeria_1999.jpg
+images/ballot.jpg  https://punchng.com/breaking-inec-releases-photos-of-sample-ballot-boxes-for-2019-elections/
+images/bvas.jpg  https://businessday.ng/technology/article/inecs-budget-for-bvas-surpasses-market-cost-by-30/
+images/education.jpg  https://von.gov.ng/inec-sidec-mobilise-anambra-voters-ahead-of-2027-elections/
+images/staff.jpg  https://inecnews.com/atser-urges-voter-education-desk-officers-to-protect-inecs-reputation/
+images/nigeria.svg  https://upload.wikimedia.org/wikipedia/commons/1/18/Nigeria_location_map.svg
+images/icon-arrow-up-right.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/arrow-up-right.svg
+images/icon-menu.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/menu.svg
+images/icon-chart-column.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/chart-column.svg
+images/icon-id-card.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/id-card.svg
+images/icon-search.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/search.svg
+images/icon-vote.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/vote.svg
+images/icon-user-plus.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/user-plus.svg
+images/icon-mail.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/mail.svg
+images/icon-users.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/users.svg
+images/icon-eye.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/eye.svg
+images/icon-network.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/network.svg
+images/icon-phone.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/phone.svg
+images/icon-target.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/target.svg
+images/icon-shield-check.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/shield-check.svg
+images/icon-clock.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/clock.svg
+images/icon-house.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/house.svg
+images/icon-calendar-days.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/calendar-days.svg
+images/icon-map-pin.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/map-pin.svg
+images/icon-info.svg  https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/info.svgTab and touch icons: emblem detail from images/crest.png, INEC. Converted to PNG and multi-size ICO.

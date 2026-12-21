@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-NG">
+  <head>
+    <!-- From Getting Started with HTML, I used a distinct title because readers need to identify each tab. -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | INEC · Citizens’ guide</title>
+    <!-- From Using Hypertext Links, I used local icon paths because the tab should identify the guide even offline. -->
+    <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48 64x64" href="favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+    <meta name="theme-color" content="#073d30" />
+    <!-- From HTML and the Web, I separated presentation from content because all four documents share one design. -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <!-- From Using Hypertext Links, I used relative addresses because the navigation must work after extraction. -->
+      <div class="wrap bar">
+        <a href="index.html"
+          ><img
+            class="logo"
+            src="images/inec-logo.png"
+            alt="Independent National Electoral Commission home"
+        /></a>
+        <nav aria-label="Main">
+          <a aria-current="page" href="index.html"
+            ><img class="icon" src="images/icon-house.svg" alt="" />Home</a
+          ><a href="about.html"><img class="icon" src="images/icon-info.svg" alt="" />About Us</a
+          ><a href="organisation.html"
+            ><img class="icon" src="images/icon-network.svg" alt="" />Organisation</a
+          ><a href="contact.html"><img class="icon" src="images/icon-mail.svg" alt="" />Contact Us</a>
+        </nav>
+        <a class="official" href="https://www.inecnigeria.org/"
+          >Official INEC site <img class="icon" src="images/icon-arrow-up-right.svg" alt=""
+        /></a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero wrap">
+        <div>
+          <small><img class="" src="images/flag.svg" alt="" /> Citizens’ guide to INEC</small>
+          <!-- From Formatting Text, I used emphasis to distinguish the institution’s name from the introduction. -->
+          <h1>Independent National<br /><em>Electoral Commission</em></h1>
+          <p>
+            Get to know Nigeria’s electoral commission, find your polling unit and reach the right office
+            for help.
+          </p>
+          <a class="btn" href="#services">Explore voter services ↓</a>
+          <a class="line" href="about.html"
+            >About INEC <img src="images/icon-arrow-up-right.svg" class="arrow" alt=""
+          /></a>
+        </div>
+        <div class="hero-photo">
+          <img class="cover" src="images/hero.jpg" alt="A smiling woman holding a small Nigerian flag" />
+        </div>
+      </section>
+      <section class="services" id="services" aria-label="Official voter services">
+        <div class="wrap quick">
+          <a href="https://cvr.inecnigeria.org/"
+            ><img class="icon" src="images/icon-user-plus.svg" alt="" /> Voter registration
+            <span><img src="images/icon-arrow-up-right.svg" class="arrow" alt="" /></span
+          ></a>
+          <a href="https://cvr.inecnigeria.org/pu"
+            ><img class="icon" src="images/icon-map-pin.svg" alt="" /> Find a polling unit
+            <span><img src="images/icon-arrow-up-right.svg" class="arrow" alt="" /></span
+          ></a>
+          <a href="https://inecelectionresults.ng/"
+            ><img class="icon" src="images/icon-chart-column.svg" alt="" /> View results
+            <span><img src="images/icon-arrow-up-right.svg" class="arrow" alt="" /></span
+          ></a>
+          <a href="https://www.inecnigeria.org/elections/calendar"
+            ><img class="icon" src="images/icon-calendar-days.svg" alt="" /> Election calendar
+            <span><img src="images/icon-arrow-up-right.svg" class="arrow" alt="" /></span
+          ></a>
+        </div>
+      </section>
+      <section class="wrap split space">
+        <img class="portrait" src="images/chairman.png" alt="Professor Joash Ojo Amupitan, SAN" />
+        <div>
+          <small>Welcome from the Chairman</small>
+          <h2>A message for <em>Nigerians</em></h2>
+          <blockquote cite="https://www.inecnigeria.org/about/leadership">
+            “The mandate of INEC is to deliver free, fair, credible, transparent, and inclusive elections
+            that reflect the will of the Nigerian people.”
+          </blockquote>
+          <strong>Prof. Joash Ojo Amupitan, SAN</strong><br />Chairman, INEC
+          <p>
+            INEC organises federal and state elections, maintains the voters’ register and educates
+            citizens about voting.
+          </p>
+          <a class="line" href="organisation.html">Meet the Commission →</a>
+        </div>
+      </section>
+      <section class="tint">
+        <div class="wrap space">
+          <small>Photo journal</small>
+          <h2>Inside an <em>election</em></h2>
+          <!-- From Using Hypertext Links, I linked each number to a named figure because readers can browse at their own pace. -->
+          <nav class="numbers" aria-label="Choose a photograph">
+            <a href="#slide0" aria-label="A polling unit on election day">01</a
+            ><a href="#slide1" aria-label="Voters queue in Pantami, Gombe">02</a
+            ><a href="#slide2" aria-label="Voter accreditation with BVAS">03</a
+            ><a href="#slide3" aria-label="Sample ballot boxes from 2019">04</a
+            ><a href="#slide4" aria-label="Voter outreach in Anambra">05</a
+            ><a href="#slide5" aria-label="An INEC briefing">06</a>
+          </nav>
+          <div class="strip" tabindex="0" aria-label="Election photographs">
+            <figure id="slide0">
+              <img class="" src="images/area.jpg" alt="A polling unit on election day" />
+              <figcaption>A polling unit on election day</figcaption>
+            </figure>
+            <figure id="slide1">
+              <img class="" src="images/voters.jpg" alt="Voters queue in Pantami, Gombe" />
+              <figcaption>Voters queue in Pantami, Gombe</figcaption>
+            </figure>
+            <figure id="slide2">
+              <img class="" src="images/bvas.jpg" alt="Voter accreditation with BVAS" />
+              <figcaption>Voter accreditation with BVAS</figcaption>
+            </figure>
+            <figure id="slide3">
+              <img class="" src="images/ballot.jpg" alt="Sample ballot boxes from 2019" />
+              <figcaption>Sample ballot boxes from 2019</figcaption>
+            </figure>
+            <figure id="slide4">
+              <img class="" src="images/education.jpg" alt="Voter outreach in Anambra" />
+              <figcaption>Voter outreach in Anambra</figcaption>
+            </figure>
+            <figure id="slide5">
+              <img class="" src="images/officials.png" alt="An INEC briefing" />
+              <figcaption>An INEC briefing</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="wrap duo space">
+        <div>
+          <img class="phone" src="images/app.png" alt="myINEC mobile application" /><small
+            >Voter education</small
+          >
+          <h2>Before you vote</h2>
+          <p>
+            Read INEC’s guidance on registration and voting. Use the official myINEC app or website for
+            updates.
+          </p>
+          <a href="https://www.inecnigeria.org/voters/education"
+            >Read the voter guide <img src="images/icon-arrow-up-right.svg" class="arrow" alt=""
+          /></a>
+        </div>
+        <div class="pvc">
+          <!-- Optional photo: replace the next src with images/pvc.jpg and update alt. --><img
+            class=""
+            src="images/icon-id-card.svg"
+            alt="Permanent voter card illustration"
+          /><small>Voter card</small>
+          <h2>Your PVC</h2>
+          <p>
+            A Permanent Voter’s Card identifies a registered voter. Direct questions about your card to
+            INEC.
+          </p>
+          <a href="contact.html">Find support →</a>
+        </div>
+      </section>
+    </main>
+    <aside class="wrap refs">
+      <h2>Sources &amp; credits</h2>
+      <a href="https://www.inecnigeria.org/about/leadership">Chairman’s statement</a> ·
+      <a href="https://www.inecnigeria.org/about">Mandate</a> ·
+      <a href="https://www.inecnigeria.org/">Voter services</a> · <a href="SOURCES.txt">Image credits</a>
+    </aside>
+    <footer>
+      <div class="wrap foot">
+        <img class="" src="images/flag.svg" alt="Nigerian flag" />
+        <span
+          >LIBS 882 · Group 9 · Independent academic project<br />For official services, visit
+          <a href="https://www.inecnigeria.org/">inecnigeria.org</a>.</span
+        >
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
